@@ -1,5 +1,4 @@
 # 애드립 RAT SDK iOS 가이드
-## SDK version 1.0.6
 
 ### 1. 초기화
 AppDelegate.m 파일에서 설정
